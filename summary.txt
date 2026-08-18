@@ -1,0 +1,19 @@
+THREE-GENERATION FILE PROCESSOR
+================================
+
+Callback version:
+2 ms
+
+Promise version:
+0 ms
+
+Async/Await version:
+1 ms
+
+Sequential read:
+0 ms
+
+Concurrent read:
+0 ms
+
+================================
